@@ -45153,3 +45153,340 @@
 2026-01-14 09:38:49,635 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
 2026-01-14 09:38:49,635 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:38:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
 2026-01-14 09:38:49,637 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:38:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:39:49,631 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:39:49,631 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:39:49,631 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:39:49,631 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:39:49,632 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:39:49,632 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:39:49,632 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:39:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:39:49,633 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:39:49 +0800] "GET /api/health HTTP/1.1" 200 9405 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:40:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:40:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:40:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:40:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:40:49,636 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:40:49,636 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:40:49,637 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:40:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:40:49,638 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:40:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:41:49,944 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:41:49,944 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:41:49,944 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:41:49,944 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:41:49,944 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:41:49,944 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:41:49,945 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:41:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:41:49,946 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:41:49 +0800] "GET /api/health HTTP/1.1" 200 9407 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:42:49,639 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:42:49,639 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:42:49,639 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:42:49,639 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:42:49,639 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:42:49,639 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:42:49,640 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:42:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:42:49,641 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:42:49 +0800] "GET /api/health HTTP/1.1" 200 9407 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:43:49,632 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:43:49,633 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:43:49,633 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:43:49,633 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:43:49,633 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:43:49,633 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:43:49,633 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:43:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:43:49,635 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:43:49 +0800] "GET /api/health HTTP/1.1" 200 9407 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:44:49,624 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:44:49,624 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:44:49,625 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:44:49,625 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:44:49,625 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:44:49,625 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:44:49,625 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:44:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:44:49,626 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:44:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:45:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:45:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:45:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:45:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:45:49,637 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:45:49,637 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:45:49,637 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:45:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:45:49,639 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:45:49 +0800] "GET /api/health HTTP/1.1" 200 9405 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:46:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:46:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:46:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:46:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:46:49,637 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:46:49,637 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:46:49,638 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:46:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:46:49,639 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:46:49 +0800] "GET /api/health HTTP/1.1" 200 9405 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:47:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:47:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:47:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:47:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:47:49,637 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:47:49,637 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:47:49,637 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:47:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:47:49,639 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:47:49 +0800] "GET /api/health HTTP/1.1" 200 9404 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:48:49,634 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:48:49,634 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:48:49,635 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:48:49,635 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:48:49,635 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:48:49,635 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:48:49,635 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:48:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:48:49,637 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:48:49 +0800] "GET /api/health HTTP/1.1" 200 9405 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:49:49,628 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:49:49,628 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:49:49,628 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:49:49,628 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:49:49,628 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:49:49,629 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:49:49,629 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:49:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:49:49,630 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:49:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:50:49,637 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:50:49,638 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:50:49,638 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:50:49,638 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:50:49,638 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:50:49,638 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:50:49,639 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:50:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:50:49,640 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:50:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:51:49,635 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:51:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:51:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:51:49,636 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:51:49,636 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:51:49,636 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:51:49,636 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:51:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:51:49,638 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:51:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:49,640 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:52:49,640 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:52:49,640 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:52:49,640 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:52:49,640 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:52:49,640 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:52:49,641 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:49,642 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:49 +0800] "GET /api/health HTTP/1.1" 200 9407 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:52,612 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:52:52,612 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:52:52,613 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:52:52,613 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:52:52,613 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:52:52,613 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:52:52,613 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:52 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:53,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:52:53,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:52:53,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:52:53,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:52:53,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:52:53,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:52:53,090 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:53 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:55,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:52:55,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:52:55,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:52:55,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:52:55,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:52:55,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:52:55,077 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:55 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:57,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:52:57,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:52:57,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:52:57,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:52:57,078 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:52:57,078 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:52:57,079 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:57 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:52:59,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:52:59,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:52:59,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:52:59,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:52:59,090 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:52:59,090 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:52:59,090 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:52:59 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:01,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:01,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:01,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:01,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:01,086 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:01,086 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:01,087 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:01 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:03,085 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:03,085 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:03,085 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:03,085 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:03,085 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:03,085 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:03,086 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:03 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:05,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:05,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:05,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:05,078 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:05,078 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:05,078 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:05,078 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:05 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:07,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:07,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:07,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:07,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:07,088 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:07,088 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:07,089 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:07 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:09,079 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:09,079 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:09,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:09,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:09,080 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:09,080 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:09,080 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:09 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:11,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:11,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:11,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:11,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:11,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:11,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:11,089 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:11 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:13,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:13,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:13,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:13,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:13,081 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:13,081 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:13,081 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:13 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:15,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:15,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:15,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:15,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:15,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:15,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:15,090 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:15 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:17,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:17,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:17,085 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:17,085 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:17,085 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:17,085 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:17,085 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:17 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:19,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:19,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:19,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:19,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:19,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:19,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:19,084 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:19 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:19,407 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:19 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:21,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:21,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:21,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:21,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:21,085 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:21,085 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:21,085 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:21 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:23,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:23,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:23,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:23,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:23,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:23,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:23,089 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:23 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:25,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:25,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:25,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:25,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:25,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:25,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:25,078 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:25 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:27,091 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:27,091 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:27,091 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:27,091 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:27,091 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:27,091 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:27,092 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:27 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:29,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:29,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:29,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:29,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:29,090 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:29,090 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:29,091 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:29 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:31,083 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:31,083 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:31,083 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:31,083 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:31,083 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:31,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:31,084 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:31 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:33,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:33,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:33,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:33,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:33,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:33,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:33,084 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:33 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:35,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:35,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:35,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:35,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:35,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:35,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:35,078 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:35 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:37,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:37,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:37,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:37,080 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:37,080 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:37,081 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:37,081 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:37 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:39,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:39,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:39,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:39,084 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:39,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:39,084 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:39,085 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:39 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:41,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:41,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:41,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:41,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:41,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:41,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:41,077 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:41 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:43,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:43,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:43,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:43,086 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:43,086 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:43,087 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:43,087 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:43 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:45,076 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:45,076 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:45,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:45,077 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:45,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:45,077 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:45,077 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:45 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:47,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:47,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:47,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:47,090 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:47,090 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:47,090 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:47,091 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:47 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:49,109 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:49,109 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:49,109 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:49,109 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:49,109 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:49,109 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:49,110 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:49 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:49,416 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:49 +0800] "GET /api/health HTTP/1.1" 200 9406 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:51,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Handler called for event: system.poll_messages
+2026-01-14 09:53:51,088 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Requesting agent: admin
+2026-01-14 09:53:51,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Serialized 0 messages
+2026-01-14 09:53:51,089 - openagents.core.system_commands.default-network-1 - INFO - 🔧 POLL_MESSAGES: Sending response with 0 messages to admin
+2026-01-14 09:53:51,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Processing 0 polled messages for admin
+2026-01-14 09:53:51,089 - openagents.core.transports.http - INFO - 🔧 HTTP: Successfully converted 0 messages for HTTP response
+2026-01-14 09:53:51,089 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:51 +0800] "GET /api/poll?agent_id=admin&secret=fUdvzssMb8rtWEARF9cMiiZeGcJuZkJAdc1MsQxTuQf23i50OJ44F0qszS7X2m1y HTTP/1.1" 200 465 "http://localhost:8700/studio/messaging" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:52,996 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:52 +0800] "GET /studio/messaging HTTP/1.1" 200 1417 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:53,437 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:53 +0800] "GET /api/health HTTP/1.1" 200 9407 "http://localhost:8700/studio" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:53,460 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:53 +0800] "GET /favicon.ico HTTP/1.1" 200 15801 "http://localhost:8700/studio" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:53,466 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:53 +0800] "GET /favicon.ico HTTP/1.1" 200 15801 "http://localhost:8700/studio" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:53,484 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:53 +0800] "GET /api/health HTTP/1.1" 200 9407 "http://localhost:8700/studio" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+2026-01-14 09:53:53,762 - aiohttp.access - INFO - 127.0.0.1 [14/Jan/2026:09:53:53 +0800] "GET /manifest.json HTTP/1.1" 200 705 "http://localhost:8700/studio" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
