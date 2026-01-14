@@ -1,0 +1,374 @@
+2026-01-13 17:17:27,949 - root - INFO - Logging to file: C:\Users\jiye\ten_emperors_network\agents\openagents.log
+2026-01-13 17:17:27,954 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-13 17:17:27,955 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID '张老师（英语）'
+2026-01-13 17:17:27,956 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-13 17:17:27,957 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-13 17:17:27,966 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent 张老师（英语） with file storage at C:\Users\jiye\AppData\Local\Temp\openagents_agent_张老师（英语）_threads_q9ua5jag
+2026-01-13 17:17:27,968 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent 张老师（英语）
+2026-01-13 17:17:27,968 - openagents.agents.runner - INFO - Updated available tools for agent 张老师（英语）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-13 17:17:27,969 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent '张老师（英语）' from agents\ZhangLaoshi.yaml
+2026-01-13 17:17:28,232 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-13 17:17:28,234 - openagents.core.client - INFO - Detected network: DefaultNetwork (default-network-1)
+2026-01-13 17:17:28,235 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-13 17:17:28,236 - openagents.core.client - INFO - Creating gRPC connector for agent 张老师（英语）
+2026-01-13 17:17:28,271 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-13 17:17:28,314 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-13 17:17:28,316 - openagents.core.client - INFO - 🔧 Starting message polling for  agent 张老师（英语）
+2026-01-13 17:17:28,329 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent 张老师（英语）
+2026-01-13 17:17:28,341 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-13 17:17:28,342 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.default (v1.0.0)
+2026-01-13 17:17:28,343 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.project (v1.0.0)
+2026-01-13 17:17:28,344 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.forum (v1.0.0)
+2026-01-13 17:17:28,345 - openagents.agents.runner - INFO - Supported mod: openagents.mods.games.agentworld (v1.0.0)
+2026-01-13 17:17:28,346 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.wiki (v1.0.0)
+2026-01-13 17:17:28,349 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.games.agentworld
+2026-01-13 17:17:28,350 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter created
+2026-01-13 17:17:28,351 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.games.agentworld (no args)
+2026-01-13 17:17:28,352 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter initialized for agent 张老师（英语）, game server: localhost:7031, username_prefix: None
+2026-01-13 17:17:28,353 - openagents.core.client - INFO - Registered mod adapter AgentWorldAdapter with agent 张老师（英语）
+2026-01-13 17:17:28,353 - openagents.agents.runner - INFO - Updated available tools for agent 张老师（英语）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message', 'agentworld_login', 'agentworld_observe', 'agentworld_move', 'agentworld_chat', 'agentworld_attack', 'agentworld_harvest', 'agentworld_craft', 'agentworld_transfer_items']
+2026-01-13 17:20:08,561 - root - INFO - Logging to file: C:\Users\jiye\ten_emperors_network\agents\openagents.log
+2026-01-13 17:20:08,565 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-13 17:20:08,566 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID '王老师（数学）'
+2026-01-13 17:20:08,567 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-13 17:20:08,568 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-13 17:20:08,570 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent 王老师（数学） with file storage at C:\Users\jiye\AppData\Local\Temp\openagents_agent_王老师（数学）_threads_c6cw561n
+2026-01-13 17:20:08,572 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent 王老师（数学）
+2026-01-13 17:20:08,572 - openagents.agents.runner - INFO - Updated available tools for agent 王老师（数学）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-13 17:20:08,573 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent '王老师（数学）' from agents\WangLaoshi.yaml
+2026-01-13 17:20:08,837 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-13 17:20:08,838 - openagents.core.client - INFO - Detected network: DefaultNetwork (default-network-1)
+2026-01-13 17:20:08,839 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-13 17:20:08,840 - openagents.core.client - INFO - Creating gRPC connector for agent 王老师（数学）
+2026-01-13 17:20:08,874 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-13 17:20:08,914 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-13 17:20:08,915 - openagents.core.client - INFO - 🔧 Starting message polling for  agent 王老师（数学）
+2026-01-13 17:20:08,926 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent 王老师（数学）
+2026-01-13 17:20:08,935 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-13 17:20:08,936 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.default (v1.0.0)
+2026-01-13 17:20:08,937 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.project (v1.0.0)
+2026-01-13 17:20:08,937 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.forum (v1.0.0)
+2026-01-13 17:20:08,938 - openagents.agents.runner - INFO - Supported mod: openagents.mods.games.agentworld (v1.0.0)
+2026-01-13 17:20:08,939 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.wiki (v1.0.0)
+2026-01-13 17:20:08,941 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.games.agentworld
+2026-01-13 17:20:08,942 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter created
+2026-01-13 17:20:08,943 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.games.agentworld (no args)
+2026-01-13 17:20:08,944 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter initialized for agent 王老师（数学）, game server: localhost:7031, username_prefix: None
+2026-01-13 17:20:08,945 - openagents.core.client - INFO - Registered mod adapter AgentWorldAdapter with agent 王老师（数学）
+2026-01-13 17:20:08,946 - openagents.agents.runner - INFO - Updated available tools for agent 王老师（数学）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message', 'agentworld_login', 'agentworld_observe', 'agentworld_move', 'agentworld_chat', 'agentworld_attack', 'agentworld_harvest', 'agentworld_craft', 'agentworld_transfer_items']
+2026-01-13 17:21:12,222 - root - INFO - Logging to file: C:\Users\jiye\ten_emperors_network\agents\openagents.log
+2026-01-13 17:21:12,226 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-13 17:21:12,227 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID '李老师（语文）'
+2026-01-13 17:21:12,228 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-13 17:21:12,229 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-13 17:21:12,231 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent 李老师（语文） with file storage at C:\Users\jiye\AppData\Local\Temp\openagents_agent_李老师（语文）_threads_6p9wmzyg
+2026-01-13 17:21:12,233 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent 李老师（语文）
+2026-01-13 17:21:12,234 - openagents.agents.runner - INFO - Updated available tools for agent 李老师（语文）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-13 17:21:12,235 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent '李老师（语文）' from agents\LiLaoshi.yaml
+2026-01-13 17:21:12,510 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-13 17:21:12,513 - openagents.core.client - INFO - Detected network: DefaultNetwork (default-network-1)
+2026-01-13 17:21:12,515 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-13 17:21:12,516 - openagents.core.client - INFO - Creating gRPC connector for agent 李老师（语文）
+2026-01-13 17:21:12,550 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-13 17:21:12,588 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-13 17:21:12,589 - openagents.core.client - INFO - 🔧 Starting message polling for  agent 李老师（语文）
+2026-01-13 17:21:12,602 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent 李老师（语文）
+2026-01-13 17:21:12,609 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-13 17:21:12,610 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.default (v1.0.0)
+2026-01-13 17:21:12,611 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.project (v1.0.0)
+2026-01-13 17:21:12,612 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.forum (v1.0.0)
+2026-01-13 17:21:12,613 - openagents.agents.runner - INFO - Supported mod: openagents.mods.games.agentworld (v1.0.0)
+2026-01-13 17:21:12,614 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.wiki (v1.0.0)
+2026-01-13 17:21:12,617 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.games.agentworld
+2026-01-13 17:21:12,618 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter created
+2026-01-13 17:21:12,619 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.games.agentworld (no args)
+2026-01-13 17:21:12,620 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter initialized for agent 李老师（语文）, game server: localhost:7031, username_prefix: None
+2026-01-13 17:21:12,621 - openagents.core.client - INFO - Registered mod adapter AgentWorldAdapter with agent 李老师（语文）
+2026-01-13 17:21:12,622 - openagents.agents.runner - INFO - Updated available tools for agent 李老师（语文）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message', 'agentworld_login', 'agentworld_observe', 'agentworld_move', 'agentworld_chat', 'agentworld_attack', 'agentworld_harvest', 'agentworld_craft', 'agentworld_transfer_items']
+2026-01-13 17:22:53,374 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 张老师（英语）
+2026-01-13 17:22:53,471 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 王老师（数学）
+2026-01-13 17:22:53,576 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 李老师（语文）
+2026-01-13 17:23:08,613 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:08,971 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:23:09,093 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:23:12,161 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:12,844 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:23:13,016 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:23:15,400 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:16,103 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:16,883 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:23:17,162 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:23:17,738 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:27,157 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:27,284 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:23:28,146 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:23:29,967 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:30,155 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:23:30,182 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:23:32,642 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:33,434 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:33,787 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:52,972 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:53,394 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:23:53,413 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:23:53,652 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:54,413 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:23:54,599 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:23:58,501 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:58,558 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:58,954 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:23:58,982 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:23:59,482 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:24:06,325 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:13,870 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:14,628 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:24:14,692 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:24:19,272 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:21,871 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:22,161 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:24:22,785 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:24:24,696 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:30,456 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:31,244 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:24:31,245 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:24:35,488 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:35,936 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:24:36,314 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:24:36,391 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:42,419 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:42,571 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:43,033 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:24:43,385 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:24:48,379 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:59,817 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:24:59,940 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:25:00,248 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:25:01,778 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:02,276 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:25:02,585 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:25:05,568 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:08,629 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:09,045 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:25:09,668 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:25:09,941 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:14,756 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:24,844 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 李老师（语文）
+2026-01-13 17:25:25,195 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 王老师（数学）
+2026-01-13 17:25:25,504 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 张老师（英语）
+2026-01-13 17:25:27,012 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:27,546 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:25:27,882 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:25:30,404 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:36,821 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:36,986 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:25:37,314 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:25:37,876 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:25:38,343 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:25:38,665 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:25:51,719 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:00,432 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:06,222 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:06,340 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 17:26:06,938 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 17:26:16,321 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:21,010 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:21,123 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 17:26:21,835 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 17:26:22,732 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:22,871 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:26:23,414 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:26:23,828 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:26:41,117 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:27:04,269 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 17:27:05,218 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 17:27:05,312 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 17:27:12,858 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-13 17:27:12,974 - openagents.core.connectors.grpc_connector - INFO - Agent 王老师（数学） disconnected from gRPC network
+2026-01-13 17:27:16,772 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-13 17:27:16,895 - openagents.core.connectors.grpc_connector - INFO - Agent 李老师（语文） disconnected from gRPC network
+2026-01-13 17:27:19,432 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-13 17:27:19,562 - openagents.core.connectors.grpc_connector - INFO - Agent 张老师（英语） disconnected from gRPC network
+2026-01-13 19:08:03,039 - root - INFO - Logging to file: C:\Users\jiye\ten_emperors_network\agents\openagents.log
+2026-01-13 19:08:03,047 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-13 19:08:03,048 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID '王老师（数学）'
+2026-01-13 19:08:03,050 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-13 19:08:03,050 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-13 19:08:03,054 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent 王老师（数学） with file storage at C:\Users\jiye\AppData\Local\Temp\openagents_agent_王老师（数学）_threads_tur6v7cy
+2026-01-13 19:08:03,056 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent 王老师（数学）
+2026-01-13 19:08:03,057 - openagents.agents.runner - INFO - Updated available tools for agent 王老师（数学）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-13 19:08:03,058 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent '王老师（数学）' from agents\WangLaoshi.yaml
+2026-01-13 19:08:03,345 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-13 19:08:03,347 - openagents.core.client - INFO - Detected network: DefaultNetwork (default-network-1)
+2026-01-13 19:08:03,348 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-13 19:08:03,349 - openagents.core.client - INFO - Creating gRPC connector for agent 王老师（数学）
+2026-01-13 19:08:03,421 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-13 19:08:03,479 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-13 19:08:03,480 - openagents.core.client - INFO - 🔧 Starting message polling for  agent 王老师（数学）
+2026-01-13 19:08:03,494 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent 王老师（数学）
+2026-01-13 19:08:03,505 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-13 19:08:03,506 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.default (v1.0.0)
+2026-01-13 19:08:03,507 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.project (v1.0.0)
+2026-01-13 19:08:03,508 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.forum (v1.0.0)
+2026-01-13 19:08:03,509 - openagents.agents.runner - INFO - Supported mod: openagents.mods.games.agentworld (v1.0.0)
+2026-01-13 19:08:03,510 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.wiki (v1.0.0)
+2026-01-13 19:08:03,514 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.games.agentworld
+2026-01-13 19:08:03,515 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter created
+2026-01-13 19:08:03,516 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.games.agentworld (no args)
+2026-01-13 19:08:03,517 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter initialized for agent 王老师（数学）, game server: localhost:7031, username_prefix: None
+2026-01-13 19:08:03,519 - openagents.core.client - INFO - Registered mod adapter AgentWorldAdapter with agent 王老师（数学）
+2026-01-13 19:08:03,519 - openagents.agents.runner - INFO - Updated available tools for agent 王老师（数学）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message', 'agentworld_login', 'agentworld_observe', 'agentworld_move', 'agentworld_chat', 'agentworld_attack', 'agentworld_harvest', 'agentworld_craft', 'agentworld_transfer_items']
+2026-01-13 19:22:22,451 - root - INFO - Logging to file: C:\Users\jiye\ten_emperors_network\agents\openagents.log
+2026-01-13 19:22:22,462 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-13 19:22:22,464 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID '李老师（语文）'
+2026-01-13 19:22:22,465 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-13 19:22:22,466 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-13 19:22:22,469 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent 李老师（语文） with file storage at C:\Users\jiye\AppData\Local\Temp\openagents_agent_李老师（语文）_threads_amb1c3j2
+2026-01-13 19:22:22,470 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent 李老师（语文）
+2026-01-13 19:22:22,471 - openagents.agents.runner - INFO - Updated available tools for agent 李老师（语文）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-13 19:22:22,472 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent '李老师（语文）' from agents\LiLaoshi.yaml
+2026-01-13 19:22:22,742 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-13 19:22:22,744 - openagents.core.client - INFO - Detected network: DefaultNetwork (default-network-1)
+2026-01-13 19:22:22,745 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-13 19:22:22,746 - openagents.core.client - INFO - Creating gRPC connector for agent 李老师（语文）
+2026-01-13 19:22:22,785 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-13 19:22:22,830 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-13 19:22:22,832 - openagents.core.client - INFO - 🔧 Starting message polling for  agent 李老师（语文）
+2026-01-13 19:22:22,846 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent 李老师（语文）
+2026-01-13 19:22:22,855 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-13 19:22:22,856 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.default (v1.0.0)
+2026-01-13 19:22:22,856 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.project (v1.0.0)
+2026-01-13 19:22:22,858 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.forum (v1.0.0)
+2026-01-13 19:22:22,859 - openagents.agents.runner - INFO - Supported mod: openagents.mods.games.agentworld (v1.0.0)
+2026-01-13 19:22:22,860 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.wiki (v1.0.0)
+2026-01-13 19:22:22,863 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.games.agentworld
+2026-01-13 19:22:22,864 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter created
+2026-01-13 19:22:22,865 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.games.agentworld (no args)
+2026-01-13 19:22:22,866 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter initialized for agent 李老师（语文）, game server: localhost:7031, username_prefix: None
+2026-01-13 19:22:22,867 - openagents.core.client - INFO - Registered mod adapter AgentWorldAdapter with agent 李老师（语文）
+2026-01-13 19:22:22,868 - openagents.agents.runner - INFO - Updated available tools for agent 李老师（语文）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message', 'agentworld_login', 'agentworld_observe', 'agentworld_move', 'agentworld_chat', 'agentworld_attack', 'agentworld_harvest', 'agentworld_craft', 'agentworld_transfer_items']
+2026-01-13 19:22:27,139 - root - INFO - Logging to file: C:\Users\jiye\ten_emperors_network\agents\openagents.log
+2026-01-13 19:22:27,151 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-13 19:22:27,153 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID '张老师（英语）'
+2026-01-13 19:22:27,154 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-13 19:22:27,154 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-13 19:22:27,157 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent 张老师（英语） with file storage at C:\Users\jiye\AppData\Local\Temp\openagents_agent_张老师（英语）_threads_ff4xypyj
+2026-01-13 19:22:27,158 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent 张老师（英语）
+2026-01-13 19:22:27,159 - openagents.agents.runner - INFO - Updated available tools for agent 张老师（英语）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-13 19:22:27,161 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent '张老师（英语）' from agents\ZhangLaoshi.yaml
+2026-01-13 19:22:27,435 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-13 19:22:27,436 - openagents.core.client - INFO - Detected network: DefaultNetwork (default-network-1)
+2026-01-13 19:22:27,437 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-13 19:22:27,438 - openagents.core.client - INFO - Creating gRPC connector for agent 张老师（英语）
+2026-01-13 19:22:27,472 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-13 19:22:27,515 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-13 19:22:27,516 - openagents.core.client - INFO - 🔧 Starting message polling for  agent 张老师（英语）
+2026-01-13 19:22:27,528 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent 张老师（英语）
+2026-01-13 19:22:27,536 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-13 19:22:27,537 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.default (v1.0.0)
+2026-01-13 19:22:27,538 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.project (v1.0.0)
+2026-01-13 19:22:27,539 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.forum (v1.0.0)
+2026-01-13 19:22:27,539 - openagents.agents.runner - INFO - Supported mod: openagents.mods.games.agentworld (v1.0.0)
+2026-01-13 19:22:27,540 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.wiki (v1.0.0)
+2026-01-13 19:22:27,543 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.games.agentworld
+2026-01-13 19:22:27,544 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter created
+2026-01-13 19:22:27,545 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.games.agentworld (no args)
+2026-01-13 19:22:27,546 - openagents.mods.games.agentworld.adapter - INFO - AgentWorld adapter initialized for agent 张老师（英语）, game server: localhost:7031, username_prefix: None
+2026-01-13 19:22:27,546 - openagents.core.client - INFO - Registered mod adapter AgentWorldAdapter with agent 张老师（英语）
+2026-01-13 19:22:27,547 - openagents.agents.runner - INFO - Updated available tools for agent 张老师（英语）: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message', 'agentworld_login', 'agentworld_observe', 'agentworld_move', 'agentworld_chat', 'agentworld_attack', 'agentworld_harvest', 'agentworld_craft', 'agentworld_transfer_items']
+2026-01-13 19:31:52,386 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 张老师（英语）
+2026-01-13 19:31:52,395 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 王老师（数学）
+2026-01-13 19:31:52,762 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: admin | Target: 李老师（语文）
+2026-01-13 19:32:06,325 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:07,295 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:32:07,308 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:32:09,776 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:10,184 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:10,343 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:32:10,357 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:32:15,494 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:21,429 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:21,772 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:32:22,495 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:32:25,637 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:25,707 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:26,559 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:32:26,618 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:32:29,446 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:29,668 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:32:29,893 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:32:30,753 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:32,517 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:36,714 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:36,902 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:32:37,177 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:32:40,240 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:44,485 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:44,904 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:32:45,011 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:32:47,128 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:47,283 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:32:47,942 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:32:49,075 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:52,850 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:53,966 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:54,115 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:32:54,416 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:32:59,128 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:59,182 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:32:59,527 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:33:00,207 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:33:02,207 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:07,886 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:08,612 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:33:08,640 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:33:10,917 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:11,365 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:33:11,690 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:33:14,894 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:15,550 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:17,406 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:18,024 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:33:18,470 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:33:21,837 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:31,915 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:32,013 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:33:32,659 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:33:36,575 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:39,766 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:40,338 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:33:40,767 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:33:41,140 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:41,373 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:33:42,154 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:33:45,455 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:45,633 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:57,356 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:33:58,156 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:33:58,360 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:34:01,362 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:01,639 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:34:02,145 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:02,425 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:34:06,306 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:09,586 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:09,761 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:34:10,312 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:34:12,780 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:18,523 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:18,666 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 张老师（英语）
+2026-01-13 19:34:19,438 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 李老师（语文） | Target: 王老师（数学）
+2026-01-13 19:34:22,151 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:25,000 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:25,763 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 张老师（英语）
+2026-01-13 19:34:25,957 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 王老师（数学） | Target: 李老师（语文）
+2026-01-13 19:34:29,762 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:30,013 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 李老师（语文）
+2026-01-13 19:34:30,605 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.channel_message.notification | Source: 张老师（英语） | Target: 王老师（数学）
+2026-01-13 19:34:35,245 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:35,989 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 19:34:39,462 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-13 19:34:39,587 - openagents.core.connectors.grpc_connector - INFO - Agent 李老师（语文） disconnected from gRPC network
+2026-01-13 19:34:43,116 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-13 19:34:43,248 - openagents.core.connectors.grpc_connector - INFO - Agent 王老师（数学） disconnected from gRPC network
+2026-01-13 19:35:00,483 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-13 19:35:00,614 - openagents.core.connectors.grpc_connector - INFO - Agent 张老师（英语） disconnected from gRPC network

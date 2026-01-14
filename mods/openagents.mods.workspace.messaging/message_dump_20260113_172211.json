@@ -1,0 +1,24 @@
+{
+  "admin_1768296131643_pth7mae9l": {
+    "event_name": "thread.channels.list",
+    "source_id": "admin",
+    "event_id": "admin_1768296131643_pth7mae9l",
+    "timestamp": 1768296131,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "N1NJ3AF8hNuK89dnO8HhcXKwNyvD5HxjnDdRchlzYOhATiZVX2hTBkXLkZJ9eCUX",
+    "source_agent_group": "admin"
+  }
+}
